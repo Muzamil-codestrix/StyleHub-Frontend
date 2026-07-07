@@ -1,0 +1,88 @@
+const products = [
+  {
+    id: 1,
+    title: "Nike Air Max",
+    price: 4999,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+    category: "Shoes",
+  },
+  {
+    id: 2,
+    title: "Adidas Sneakers",
+    price: 3799,
+    image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600",
+    category: "Shoes",
+  },
+  {
+    id: 3,
+    title: "Puma Running Shoes",
+    price: 4299,
+    image: "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=600",
+    category: "Shoes",
+  },
+  {
+    id: 4,
+    title: "Men's Hoodie",
+    price: 1999,
+    image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+    category: "Men",
+  },
+  {
+    id: 5,
+    title: "Denim Jacket",
+    price: 2499,
+    image: "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600",
+    category: "Men",
+  },
+  {
+    id: 6,
+    title: "Formal Shirt",
+    price: 1499,
+    image: "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600",
+    category: "Men",
+  },
+  {
+    id: 7,
+    title: "Summer Dress",
+    price: 2299,
+    image: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600",
+    category: "Women",
+  },
+  {
+    id: 8,
+    title: "Luxury Handbag",
+    price: 3299,
+    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
+    category: "Bags",
+  },
+  {
+    id: 9,
+    title: "Women's Heels",
+    price: 2599,
+    image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600",
+    category: "Women",
+  },
+  {
+    id: 10,
+    title: "Smart Watch",
+    price: 3999,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+    category: "Accessories",
+  },
+  {
+    id: 11,
+    title: "Luxury Watch",
+    price: 5499,
+    image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600",
+    category: "Accessories",
+  },
+  {
+    id: 12,
+    title: "Wireless Earbuds",
+    price: 1999,
+    image: "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600",
+    category: "Electronics",
+  },
+];
+
+export default products;

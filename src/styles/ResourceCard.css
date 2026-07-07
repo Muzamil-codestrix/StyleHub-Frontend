@@ -1,0 +1,36 @@
+.resource-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.resource-card:hover {
+  transform: scale(1.03);
+}
+
+.resource-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.resource-card h3 {
+  margin: 10px 0;
+}
+
+.resource-card p {
+  color: gray;
+  font-size: 13px;
+}
+
+.resource-card button {
+  background: #ff3f6c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}

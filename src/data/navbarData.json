@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Blog",
+    "path": "/blog",
+    "icon": "/assets/images/blog.png"
+  },
+  {
+    "id": 2,
+    "title": "Resources",
+    "path": "/resources",
+    "icon": "/assets/images/resource.png"
+  },
+  {
+    "id": 3,
+    "title": "Free Tools",
+    "path": "/free-tools",
+    "icon": "/assets/images/tool-box.png"
+  },
+  {
+    "id": 4,
+    "title": "Solutions",
+    "path": "/solutions",
+    "icon": "/assets/images/idea.png"
+  },
+  {
+    "id": 5,
+    "title": "About Us",
+    "path": "/about",
+    "icon": "/assets/images/person.png"
+  },
+  {
+    "id": 6,
+    "title": "Contact",
+    "path": "/contact",
+    "icon": "/assets/images/person.png"
+  },
+  {
+    "id": 7,
+    "title": "Login",
+    "path": "/loginpage",
+    "icon": "/login.png"
+  },
+  {
+    "id": 8,
+    "title": "Signup",
+    "path": "/signuppage",
+    "icon": "/signup.png"
+  }
+]

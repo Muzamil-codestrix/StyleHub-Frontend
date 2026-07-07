@@ -1,0 +1,16 @@
+.resources {
+  padding: 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.resources h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}

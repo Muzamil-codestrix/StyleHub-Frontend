@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f7f7f7;
+}
+
+button {
+  cursor: pointer;
+}
+
+.resource-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resource-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.resource-card button {
+  background: #ff3f6c;
+  color: white;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+}
